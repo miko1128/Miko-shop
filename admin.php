@@ -2,14 +2,9 @@
 session_start();
 require __DIR__ . '/db.php';
 
-// Separate admin guard so only the admin login route can access this panel
-if (empty($_SESSION['loggedin'])) {
+// Admin guard: if not authenticated as admin, redirect to admin_login.php
+if (empty($_SESSION['loggedin']) || empty($_SESSION['is_admin'])) {
     header('Location: admin_login.php');
-    exit();
-}
-
-if (empty($_SESSION['is_admin'])) {
-    header('Location: index.php');
     exit();
 }
 

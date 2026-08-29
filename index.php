@@ -135,7 +135,7 @@ function escape(string $value): string
                 <?php if ($loggedIn): ?>
                     <a href="orders.php">My Orders</a>
                     <?php if ($isAdmin): ?>
-                        <a href="admin.php">Admin</a>
+                        <a href="admin_login.php">Admin</a>
                     <?php endif; ?>
                     <a href="logout.php">Logout</a>
                 <?php else: ?>
