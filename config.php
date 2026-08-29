@@ -29,7 +29,6 @@ if (!defined('STORE_CURRENCY')) {
 // Supported payment methods for checkout.
 if (!defined('PAYMENT_METHODS')) {
     define('PAYMENT_METHODS', [
-        'stripe' => 'Stripe (Test Mode)',
         'khalti' => 'Khalti',
         'esewa' => 'eSewa',
         'cod' => 'Cash on Delivery',
