@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIKO | Soft Kawaii Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-shapes" aria-hidden="true">
+        <span class="shape heart"></span>
+        <span class="shape star"></span>
+        <span class="shape heart"></span>
+        <span class="shape star"></span>
+    </div>
+    <div id="cursor"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#home" class="brand">MIKO</a>
+            <nav class="site-nav" id="siteNav">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#arrivals">New Arrivals</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search"><span class="icon">🔍</span></button>
+                <button class="icon-btn" aria-label="Cart"><span class="icon">🛒</span></button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-copy">
+                <span class="eyebrow">Soft luxury meets playful charm</span>
+                <h1>Cute things curated for your soft life ✨</h1>
+                <p>Fashion, accessories & kawaii essentials made for a dreamy everyday.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#shop">Shop Now</a>
+                    <a class="btn btn-secondary" href="#arrivals">New Arrivals</a>
+                </div>
+            </div>
+            <div class="hero-cards">
+                <div class="hero-card hero-card-1">
+                    <div class="card-image"></div>
+                    <p>Pastel shoulder bag</p>
+                </div>
+                <div class="hero-card hero-card-2">
+                    <div class="card-image"></div>
+                    <p>Heart-shaped hoop earrings</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section featured" id="shop">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Featured Picks</span>
+                    <h2>Sweet essentials to wear and share</h2>
+                </div>
+                <a href="#arrivals" class="link-secondary">View all</a>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-thumb product-thumb-pink"></div>
+                    <div class="product-details">
+                        <p class="product-name">Blush Ribbon Bag</p>
+                        <span class="product-price">$42</span>
+                        <button class="btn btn-add">Add to Cart</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-thumb product-thumb-cream"></div>
+                    <div class="product-details">
+                        <p class="product-name">Mini Cloud Wallet</p>
+                        <span class="product-price">$28</span>
+                        <button class="btn btn-add">Add to Cart</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-thumb product-thumb-lilac"></div>
+                    <div class="product-details">
+                        <p class="product-name">Pearl Charm Scrunchie</p>
+                        <span class="product-price">$16</span>
+                        <button class="btn btn-add">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section arrivals" id="arrivals">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">New Arrivals</span>
+                    <h2>Scroll through the latest soft drops</h2>
+                </div>
+            </div>
+            <div class="carousel" tabindex="0">
+                <article class="arrival-card">
+                    <div class="arrival-image arrival-image-1"></div>
+                    <p class="arrival-name">Candy Cloud Sunglasses</p>
+                    <span class="arrival-price">$34</span>
+                </article>
+                <article class="arrival-card">
+                    <div class="arrival-image arrival-image-2"></div>
+                    <p class="arrival-name">Milkshake Phone Case</p>
+                    <span class="arrival-price">$18</span>
+                </article>
+                <article class="arrival-card">
+                    <div class="arrival-image arrival-image-3"></div>
+                    <p class="arrival-name">Mochi Lip Tint Set</p>
+                    <span class="arrival-price">$22</span>
+                </article>
+                <article class="arrival-card">
+                    <div class="arrival-image arrival-image-4"></div>
+                    <p class="arrival-name">Kawaii Cloud Hoodie</p>
+                    <span class="arrival-price">$52</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section best-sellers">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Best Sellers</span>
+                    <h2>Our most-loved wardrobe must-haves</h2>
+                </div>
+            </div>
+            <div class="seller-grid">
+                <article class="seller-card">
+                    <span class="badge">Trending</span>
+                    <div class="seller-thumb seller-thumb-1"></div>
+                    <p class="product-name">Satin Bow Clutch</p>
+                    <span class="product-price">$46</span>
+                </article>
+                <article class="seller-card">
+                    <span class="badge">Trending</span>
+                    <div class="seller-thumb seller-thumb-2"></div>
+                    <p class="product-name">Cherry Blossom Necklace</p>
+                    <span class="product-price">$38</span>
+                </article>
+                <article class="seller-card">
+                    <span class="badge">Trending</span>
+                    <div class="seller-thumb seller-thumb-3"></div>
+                    <p class="product-name">Velvet Heart Slides</p>
+                    <span class="product-price">$29</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reviews" id="about">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Customer Love</span>
+                    <h2>Soft reviews from happy MIKO fans</h2>
+                </div>
+            </div>
+            <div class="review-grid">
+                <article class="review-card">
+                    <div class="review-top">
+                        <div class="review-avatar">AO</div>
+                        <div>
+                            <strong>Aoi</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"The cutest package ever! Everything felt luxurious and soft. I’m obsessed."</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-top">
+                        <div class="review-avatar">MI</div>
+                        <div>
+                            <strong>Mina</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"Beautiful details and dreamy colors — perfect for a soft-girl wardrobe."</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-top">
+                        <div class="review-avatar">YU</div>
+                        <div>
+                            <strong>Yumi</strong>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"Fast delivery and charming packaging. Every item is such a vibe."</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section social" id="contact">
+            <div class="social-panel">
+                <div>
+                    <span class="eyebrow">Follow the flow</span>
+                    <h2>Follow <span>@miko</span> for daily soft inspo</h2>
+                </div>
+                <div class="social-grid">
+                    <div class="social-card social-card-1"></div>
+                    <div class="social-card social-card-2"></div>
+                    <div class="social-card social-card-3"></div>
+                    <div class="social-card social-card-4"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h3>Stay in the soft loop</h3>
+                <p>Subscribe for kawaii drops, restocks, and limited releases.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" aria-label="Email address">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#arrivals">New Arrivals</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p>© 2026 MIKO. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

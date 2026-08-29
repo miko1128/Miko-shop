@@ -1,0 +1,42 @@
+[
+    {
+        "id": "cat_b839c5885be0f47c0f9687b2b930714d",
+        "name": "Necklace",
+        "slug": "Accessories",
+        "description": ""
+    },
+    {
+        "id": "cat_807dcc2f0a91c64cb384e7f488013ec0",
+        "name": "Crochet Bouquet",
+        "slug": "Handmade",
+        "description": "",
+        "image": "images\/1787993356_Bundle5_medium2.jpg"
+    },
+    {
+        "id": "cat_0e2a1ca0dd24c0d7afaf4be6d36599c1",
+        "name": "Crochet Plushies",
+        "slug": "Crochet",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "cat_cbd3f0060ab3ba9b5d512a17729e1f85",
+        "name": "Hairclips",
+        "slug": "Accessories-3",
+        "description": ""
+    },
+    {
+        "id": "cat_44b0cbc608d9044c9d6f5c6fcbb65576",
+        "name": "Glasses",
+        "slug": "Accessories-1",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "cat_57d0fa39d7a73c545fce0dd1e789fb06",
+        "name": "Handbags",
+        "slug": "Accessories and crochet",
+        "description": "",
+        "image": ""
+    }
+]

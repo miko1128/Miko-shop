@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#f0fff6"/>
+  <g fill="#b9f6c0">
+    <ellipse cx="600" cy="400" rx="420" ry="220"/>
+  </g>
+  <text x="50%" y="50%" font-size="48" text-anchor="middle" fill="#2a6b3a" font-family="Arial, sans-serif">Sample Image 3</text>
+</svg>

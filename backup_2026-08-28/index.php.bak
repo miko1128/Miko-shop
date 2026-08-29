@@ -1,0 +1,26 @@
+<?php
+session_start();
+require __DIR__ . '/../db.php';
+
+$search = trim($_GET['q'] ?? '');
+$filterCategory = trim($_GET['category'] ?? '');
+$filterSubcategory = trim($_GET['subcategory'] ?? '');
+$sort = trim($_GET['sort'] ?? 'relevance');
+
+$products = loadProducts();
+$page = max(1, (int)($_GET['page'] ?? 1));
+$perPage = 8;
+
+$filteredProducts = array_filter($products, function ($product) use ($search, $filterCategory, $filterSubcategory) {
+	$text = strtolower($product['name'] . ' ' . ($product['description'] ?? '') . ' ' . ($product['category'] ?? '') . ' ' . ($product['subcategory'] ?? ''));
+	$matchesSearch = $search === '' || str_contains($text, strtolower($search));
+	$matchesCategory = $filterCategory === '' || ($product['category'] ?? '') === $filterCategory;
+	$matchesSubcategory = $filterSubcategory === '' || ($product['subcategory'] ?? '') === $filterSubcategory;
+
+	return $matchesSearch && $matchesCategory && $matchesSubcategory;
+});
+
+// ... backup truncated for size; full file exists in workspace
+
+?>
+

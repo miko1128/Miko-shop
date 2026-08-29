@@ -1,0 +1,86 @@
+[
+    {
+        "id": "user_6a365ce96871b",
+        "username": "bhumika Tamang",
+        "email": "bhumikatmg1128@gmail.com",
+        "password": "$2y$10$6trcOTXPf4pNPlUhnZSRMunC0z4IUQroTCokEbTnMG7TpaAqj9Bpa",
+        "is_admin": false,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:45",
+        "full_name": "bhumika Tamang",
+        "phone": "9841595565",
+        "address": "rsatoipul"
+    },
+    {
+        "id": "user_6a916f7403805",
+        "username": "TestCustomer",
+        "email": "testcustomer_1787916148@miko.test",
+        "password": "$2y$10$KgsUicNPhKabCwlW22YybeFrbYqKilXyJOsOjrnqSOghkKLpR59n.",
+        "is_admin": false,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:45",
+        "full_name": "Test Customer Name",
+        "phone": "9800000000",
+        "address": "Kathmandu, Nepal"
+    },
+    {
+        "id": "user_6a916fa9c9a01",
+        "username": "TestCustomer_1787916201",
+        "email": "testcustomer_1787916201@miko.test",
+        "password": "$2y$10$LvZO2X.YZDIq56\/qVdBDfuGcLe0rVDg.MIHMX6QF5jqALmCMg1kIO",
+        "is_admin": false,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:45",
+        "full_name": "Test Customer Name",
+        "phone": "9800000000",
+        "address": "Kathmandu, Nepal"
+    },
+    {
+        "id": "user_6a927f8889e1b",
+        "username": "TestCustomer_1787985800",
+        "email": "testcustomer_1787985800@miko.test",
+        "password": "$2y$10$fn07g3lFBhi901ig1oEM9uOmvyDy7dpAHNbD0Cgq4wWi11w6cKvx6",
+        "is_admin": false,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:45",
+        "full_name": "Test Customer Name",
+        "phone": "9800000000",
+        "address": "Kathmandu, Nepal"
+    },
+    {
+        "id": "user_6a928732cd545",
+        "username": "TestCustomer_1787987762",
+        "email": "testcustomer_1787987762@miko.test",
+        "password": "$2y$10$xp7ohRXwFRiG7pexsF64BuCGXZNPxwFdU58drSA\/CZJ59v4SPL1l6",
+        "is_admin": false,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:45",
+        "full_name": "Test Customer Name",
+        "phone": "9800000000",
+        "address": "Kathmandu, Nepal"
+    },
+    {
+        "id": "user_6a92884c6e277",
+        "username": "TestCustomer_1787988044",
+        "email": "testcustomer_1787988044@miko.test",
+        "password": "$2y$10$1S\/dfmoUetBa3JnmrrirGOCnGyQbuPdQK3pU4dME\/6P0NcOdqXhn.",
+        "is_admin": false,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:45",
+        "full_name": "Test Customer Name",
+        "phone": "9800000000",
+        "address": "Kathmandu, Nepal"
+    },
+    {
+        "id": "user_admin",
+        "username": "admin",
+        "email": "admin@mikoshop.test",
+        "password": "$2y$10$pFWpW96jHDNTXShMVTEGX.drTMzVrm3fSKh1hP02\/w3vbwP80CZf6",
+        "is_admin": true,
+        "wishlist": [],
+        "created_at": "2026-08-29 13:05:44",
+        "full_name": null,
+        "phone": null,
+        "address": null
+    }
+]
